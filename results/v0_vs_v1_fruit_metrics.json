@@ -1,0 +1,66 @@
+{
+  "v0": {
+    "id_apple": {
+      "label": "ID: Pick Up Apple",
+      "sr": 0.3888888888888889,
+      "wrong_pick_rate": 0.4444444444444444,
+      "n": 18
+    },
+    "id_banana": {
+      "label": "ID: Pick Up Banana",
+      "sr": 0.16666666666666666,
+      "wrong_pick_rate": 0.5,
+      "n": 18
+    },
+    "id_orange": {
+      "label": "ID: Pick Up Orange",
+      "sr": 0.4444444444444444,
+      "wrong_pick_rate": 0.3333333333333333,
+      "n": 18
+    },
+    "ood_peach": {
+      "label": "Zero-Shot OOD: Pick Up Peach (Unseen)",
+      "sr": 0.3888888888888889,
+      "wrong_pick_rate": 0.5555555555555556,
+      "n": 18
+    },
+    "clutter_mug": {
+      "label": "Clutter OOD: Apple vs Red Mug",
+      "sr": 0.2222222222222222,
+      "wrong_pick_rate": 0.6666666666666666,
+      "n": 18
+    }
+  },
+  "v1": {
+    "id_apple": {
+      "label": "ID: Pick Up Apple",
+      "sr": 0.6666666666666666,
+      "wrong_pick_rate": 0.16666666666666666,
+      "n": 18
+    },
+    "id_banana": {
+      "label": "ID: Pick Up Banana",
+      "sr": 0.7777777777777778,
+      "wrong_pick_rate": 0.1111111111111111,
+      "n": 18
+    },
+    "id_orange": {
+      "label": "ID: Pick Up Orange",
+      "sr": 0.6111111111111112,
+      "wrong_pick_rate": 0.05555555555555555,
+      "n": 18
+    },
+    "ood_peach": {
+      "label": "Zero-Shot OOD: Pick Up Peach (Unseen)",
+      "sr": 0.7222222222222222,
+      "wrong_pick_rate": 0.2222222222222222,
+      "n": 18
+    },
+    "clutter_mug": {
+      "label": "Clutter OOD: Apple vs Red Mug",
+      "sr": 0.4444444444444444,
+      "wrong_pick_rate": 0.3888888888888889,
+      "n": 18
+    }
+  }
+}

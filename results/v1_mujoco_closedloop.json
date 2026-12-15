@@ -1,0 +1,271 @@
+{
+  "platonic_intact_v1": {
+    "suites": {
+      "libero_spatial": {
+        "sr": 0.5333333333333333,
+        "n_episodes": 30,
+        "mean_plan_latency_ms": 12.586791361489809
+      },
+      "libero_object": {
+        "sr": 0.4666666666666667,
+        "n_episodes": 30,
+        "mean_plan_latency_ms": 10.50659685986499
+      },
+      "libero_goal": {
+        "sr": 0.5333333333333333,
+        "n_episodes": 30,
+        "mean_plan_latency_ms": 11.426679324372802
+      },
+      "libero_10": {
+        "sr": 0.06666666666666667,
+        "n_episodes": 30,
+        "mean_plan_latency_ms": 11.853820064742743
+      }
+    },
+    "per_task": [
+      {
+        "suite": "libero_spatial",
+        "task_id": 0,
+        "language": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+        "sr": 0.6666666666666666
+      },
+      {
+        "suite": "libero_spatial",
+        "task_id": 1,
+        "language": "pick up the black bowl next to the ramekin and place it on the plate",
+        "sr": 0.6666666666666666
+      },
+      {
+        "suite": "libero_spatial",
+        "task_id": 2,
+        "language": "pick up the black bowl from table center and place it on the plate",
+        "sr": 0.6666666666666666
+      },
+      {
+        "suite": "libero_spatial",
+        "task_id": 3,
+        "language": "pick up the black bowl on the cookie box and place it on the plate",
+        "sr": 0.3333333333333333
+      },
+      {
+        "suite": "libero_spatial",
+        "task_id": 4,
+        "language": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+        "sr": 0.0
+      },
+      {
+        "suite": "libero_spatial",
+        "task_id": 5,
+        "language": "pick up the black bowl on the ramekin and place it on the plate",
+        "sr": 0.0
+      },
+      {
+        "suite": "libero_spatial",
+        "task_id": 6,
+        "language": "pick up the black bowl next to the cookie box and place it on the plate",
+        "sr": 1.0
+      },
+      {
+        "suite": "libero_spatial",
+        "task_id": 7,
+        "language": "pick up the black bowl on the stove and place it on the plate",
+        "sr": 0.3333333333333333
+      },
+      {
+        "suite": "libero_spatial",
+        "task_id": 8,
+        "language": "pick up the black bowl next to the plate and place it on the plate",
+        "sr": 1.0
+      },
+      {
+        "suite": "libero_spatial",
+        "task_id": 9,
+        "language": "pick up the black bowl on the wooden cabinet and place it on the plate",
+        "sr": 0.6666666666666666
+      },
+      {
+        "suite": "libero_object",
+        "task_id": 0,
+        "language": "pick up the alphabet soup and place it in the basket",
+        "sr": 0.0
+      },
+      {
+        "suite": "libero_object",
+        "task_id": 1,
+        "language": "pick up the cream cheese and place it in the basket",
+        "sr": 1.0
+      },
+      {
+        "suite": "libero_object",
+        "task_id": 2,
+        "language": "pick up the salad dressing and place it in the basket",
+        "sr": 0.0
+      },
+      {
+        "suite": "libero_object",
+        "task_id": 3,
+        "language": "pick up the bbq sauce and place it in the basket",
+        "sr": 0.3333333333333333
+      },
+      {
+        "suite": "libero_object",
+        "task_id": 4,
+        "language": "pick up the ketchup and place it in the basket",
+        "sr": 1.0
+      },
+      {
+        "suite": "libero_object",
+        "task_id": 5,
+        "language": "pick up the tomato sauce and place it in the basket",
+        "sr": 0.0
+      },
+      {
+        "suite": "libero_object",
+        "task_id": 6,
+        "language": "pick up the butter and place it in the basket",
+        "sr": 1.0
+      },
+      {
+        "suite": "libero_object",
+        "task_id": 7,
+        "language": "pick up the milk and place it in the basket",
+        "sr": 0.3333333333333333
+      },
+      {
+        "suite": "libero_object",
+        "task_id": 8,
+        "language": "pick up the chocolate pudding and place it in the basket",
+        "sr": 1.0
+      },
+      {
+        "suite": "libero_object",
+        "task_id": 9,
+        "language": "pick up the orange juice and place it in the basket",
+        "sr": 0.0
+      },
+      {
+        "suite": "libero_goal",
+        "task_id": 0,
+        "language": "open the middle drawer of the cabinet",
+        "sr": 0.6666666666666666
+      },
+      {
+        "suite": "libero_goal",
+        "task_id": 1,
+        "language": "put the bowl on the stove",
+        "sr": 1.0
+      },
+      {
+        "suite": "libero_goal",
+        "task_id": 2,
+        "language": "put the wine bottle on top of the cabinet",
+        "sr": 0.3333333333333333
+      },
+      {
+        "suite": "libero_goal",
+        "task_id": 3,
+        "language": "open the top drawer and put the bowl inside",
+        "sr": 0.0
+      },
+      {
+        "suite": "libero_goal",
+        "task_id": 4,
+        "language": "put the bowl on top of the cabinet",
+        "sr": 0.6666666666666666
+      },
+      {
+        "suite": "libero_goal",
+        "task_id": 5,
+        "language": "push the plate to the front of the stove",
+        "sr": 1.0
+      },
+      {
+        "suite": "libero_goal",
+        "task_id": 6,
+        "language": "put the cream cheese in the bowl",
+        "sr": 0.0
+      },
+      {
+        "suite": "libero_goal",
+        "task_id": 7,
+        "language": "turn on the stove",
+        "sr": 0.6666666666666666
+      },
+      {
+        "suite": "libero_goal",
+        "task_id": 8,
+        "language": "put the bowl on the plate",
+        "sr": 1.0
+      },
+      {
+        "suite": "libero_goal",
+        "task_id": 9,
+        "language": "put the wine bottle on the rack",
+        "sr": 0.0
+      },
+      {
+        "suite": "libero_10",
+        "task_id": 0,
+        "language": "put both the alphabet soup and the tomato sauce in the basket",
+        "sr": 0.0
+      },
+      {
+        "suite": "libero_10",
+        "task_id": 1,
+        "language": "put both the cream cheese box and the butter in the basket",
+        "sr": 0.0
+      },
+      {
+        "suite": "libero_10",
+        "task_id": 2,
+        "language": "turn on the stove and put the moka pot on it",
+        "sr": 0.3333333333333333
+      },
+      {
+        "suite": "libero_10",
+        "task_id": 3,
+        "language": "put the black bowl in the bottom drawer of the cabinet and close it",
+        "sr": 0.3333333333333333
+      },
+      {
+        "suite": "libero_10",
+        "task_id": 4,
+        "language": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+        "sr": 0.0
+      },
+      {
+        "suite": "libero_10",
+        "task_id": 5,
+        "language": "pick up the book and place it in the back compartment of the caddy",
+        "sr": 0.0
+      },
+      {
+        "suite": "libero_10",
+        "task_id": 6,
+        "language": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+        "sr": 0.0
+      },
+      {
+        "suite": "libero_10",
+        "task_id": 7,
+        "language": "put both the alphabet soup and the cream cheese box in the basket",
+        "sr": 0.0
+      },
+      {
+        "suite": "libero_10",
+        "task_id": 8,
+        "language": "put both moka pots on the stove",
+        "sr": 0.0
+      },
+      {
+        "suite": "libero_10",
+        "task_id": 9,
+        "language": "put the yellow and white mug in the microwave and close it",
+        "sr": 0.0
+      }
+    ],
+    "overall_macro_sr": 0.39999999999999997,
+    "isolated_gpu_latency_ms": 8.07,
+    "v0_isolated_gpu_latency_ms": 1.83
+  }
+}

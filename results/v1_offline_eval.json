@@ -1,0 +1,65 @@
+{
+  "platonic_intact_v1": {
+    "alignment": {
+      "val_tangent_cos": 0.7729026738418422,
+      "val_tangent_cka": 0.7563899159431458,
+      "retrieval_r1_all_suites": 0.9375,
+      "retrieval_r1_libero_goal": 1.0,
+      "encoder_eff_rank": 99.44527435302734,
+      "projector_eff_rank": 56.28732681274414
+    },
+    "counterfactual_reversal": {
+      "overall_motor_reversal_rate": 0.4888888888888889,
+      "overall_latent_reversal_rate": 0.8333333333333334,
+      "categories": {
+        "turn_on_off": {
+          "label": "Turn On vs\nTurn Off",
+          "n": 30,
+          "motor_reversal_rate": 0.26666666666666666,
+          "latent_reversal_rate": 1.0,
+          "mean_pos_neg_action_cos": 0.24308975636959076
+        },
+        "pick_up_put_down": {
+          "label": "Pick Up vs\nPut Down",
+          "n": 30,
+          "motor_reversal_rate": 0.6333333333333333,
+          "latent_reversal_rate": 1.0,
+          "mean_pos_neg_action_cos": -0.2282384196917216
+        },
+        "push_pull": {
+          "label": "Push Away vs\nPull Back",
+          "n": 30,
+          "motor_reversal_rate": 0.7,
+          "latent_reversal_rate": 1.0,
+          "mean_pos_neg_action_cos": -0.371035568912824
+        },
+        "put_in_take_out": {
+          "label": "Put In vs\nTake Out",
+          "n": 30,
+          "motor_reversal_rate": 0.9,
+          "latent_reversal_rate": 1.0,
+          "mean_pos_neg_action_cos": -0.690295426050822
+        },
+        "open_close": {
+          "label": "Open vs\nClose",
+          "n": 30,
+          "motor_reversal_rate": 0.0,
+          "latent_reversal_rate": 0.0,
+          "mean_pos_neg_action_cos": 0.9918762703736623
+        },
+        "left_right": {
+          "label": "Move Left vs\nMove Right",
+          "n": 30,
+          "motor_reversal_rate": 0.43333333333333335,
+          "latent_reversal_rate": 1.0,
+          "mean_pos_neg_action_cos": 0.15677596926689147
+        }
+      }
+    },
+    "unseen_adverb_scaling": {
+      "unseen_adverb_scaling_accuracy": 0.2,
+      "mean_fast_to_slow_motor_speed_ratio": 1.0048807776292805,
+      "num_trials": 160
+    }
+  }
+}
